@@ -1,0 +1,18 @@
+{
+  "name": "ai-excel-expert",
+  "displayName": "AI Excel Expert (AI-08) — Xử lý bảng tính, phân tích dữ liệu và lập báo cáo",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-excel-expert",
+  "homepage": "https://github.com/vbc-official/ai-excel-expert",
+  "description": "Xử lý bảng tính, phân tích dữ liệu và lập báo cáo. Dành cho Nhân viên văn phòng.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Viết & tối ưu công thức: Tra cứu đa điều kiện (XLOOKUP, INDEX/MATCH), tổng hợp có điều kiện (SUMIFS, COUNTIFS), truy vấn mảng (QUERY, FILTER, UNIQUE) hoặc hàm tái sử dụng (LAMBDA, LET)",
+    "Làm sạch & chuẩn hóa dữ liệu: Xóa khoảng trắng thừa (TRIM), chuẩn hóa chữ hoa/thường (PROPER), tách chuỗi, chuyển đổi ngày tháng sai định dạng (Text-to-Date), loại bỏ dòng trùng lặp",
+    "Thiết kế PivotTable & KPI Dashboard: Gợi ý cấu trúc bảng dữ liệu nguồn (Tidy Data), chọn chỉ số KPI, thiết kế bố cục biểu đồ và bộ lọc (Slicer) trực quan"
+  ]
+}
