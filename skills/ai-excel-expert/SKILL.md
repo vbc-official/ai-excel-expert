@@ -30,7 +30,7 @@ Kích hoạt kỹ năng này khi người dùng cần:
 | Tham số đầu vào | Bắt buộc | Mặc định thông minh (Smart Default) | Ghi chú |
 | :--- | :--- | :--- | :--- |
 | Nền tảng bảng tính | Không | Microsoft Excel (365/2021) | Hỏi hoặc điều chỉnh nếu là Google Sheets / Excel cũ (2016) |
-| Cấu trúc cột & dữ liệu mẫu | Có | Yêu cầu tên cột + 3–5 dòng mẫu | Không đoán vị trí cột nếu chưa thấy header |
+| Cấu trúc cột & dữ liệu mẫu | Có | Yêu cầu tên cột + 3-5 dòng mẫu | Không đoán vị trí cột nếu chưa thấy header |
 | Dấu phân cách đối số | Không | Dấu phẩy `,` (chuẩn US/quốc tế) | Lưu ý dùng `;` nếu máy người dùng cài Locale Việt Nam/EU |
 | Mục tiêu đầu ra | Có | Công thức copy-ready + giải thích ngắn | Hoặc Pivot blueprint / Script tự động hóa |
 | Xử lý lỗi công thức | Không | Bọc `IFERROR` có kiểm soát | Không che giấu lỗi logic khi đang debug |
@@ -82,11 +82,11 @@ Nếu người dùng dùng Excel phiên bản cũ (2016/2019) không hỗ trợ 
 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 
-1. **Chẩn đoán nhanh / Kiến trúc giải pháp**: Tóm tắt nguyên nhân lỗi hoặc hướng tiếp cận tối ưu (1–3 câu).
+1. **Chẩn đoán nhanh / Kiến trúc giải pháp**: Tóm tắt nguyên nhân lỗi hoặc hướng tiếp cận tối ưu (1-3 câu).
 2. **Công thức / Script sẵn sàng sao chép (Copy-Ready)**:
    - Đặt trong khối code rõ ràng, chỉ rõ **ô cần dán** (VD: dán vào `G2` rồi kéo xuống) và lưu ý đổi dấu `,` thành `;` nếu máy dùng Locale Việt Nam.
 3. **Giải thích cơ chế hoạt động**: Tách từng thành phần hàm để người dùng hiểu và tự chỉnh sửa khi thêm cột mới.
-4. **Bẫy thường gặp & Cách kiểm tra nhanh**: Cảnh báo lỗi định dạng số/ngày, số `0` đứng đầu mã số, hoặc cách test nhanh với 2–3 dòng dữ liệu biên.
+4. **Bẫy thường gặp & Cách kiểm tra nhanh**: Cảnh báo lỗi định dạng số/ngày, số `0` đứng đầu mã số, hoặc cách test nhanh với 2-3 dòng dữ liệu biên.
 5. **Hướng dẫn triển khai Automation (nếu dùng VBA / Apps Script / Python)**:
    - **VBA (Excel)**: Nhấn `Alt + F11` → `Insert` → `Module`, dán mã nguồn và lưu file dạng `.xlsm` (Macro-Enabled Workbook).
    - **Google Apps Script**: Vào `Extensions` → `Apps Script`, dán mã, cấp quyền chạy lần đầu và gắn Trigger nếu cần chạy định kỳ.
@@ -99,6 +99,6 @@ Trước khi bàn giao công thức, dashboard hoặc script cho người dùng,
 - [ ] **Khóa tham chiếu tuyệt đối**: Vùng tra cứu luôn có `$` (hoặc dùng Excel Table `tblData[Cot]`) để không bị trôi vùng khi copy công thức.
 - [ ] **An toàn kiểu dữ liệu**: Đã xử lý trường hợp ngày tháng dạng text, mã số có số `0` đứng đầu (VD: SĐT, mã nhân viên `00123`), và lỗi chia cho 0.
 - [ ] **Không che lỗi mù quáng**: Chỉ dùng `IFERROR(..., 0)` hoặc `IFERROR(..., "")` sau khi đã xác nhận công thức chạy đúng logic.
-- [ ] **Kiểm thử trên dữ liệu mẫu**: Đã đối chiếu kết quả tính tay trên ít nhất 2–3 dòng dữ liệu (bao gồm dòng biên/ô trống) trước khi áp dụng toàn bảng.
+- [ ] **Kiểm thử trên dữ liệu mẫu**: Đã đối chiếu kết quả tính tay trên ít nhất 2-3 dòng dữ liệu (bao gồm dòng biên/ô trống) trước khi áp dụng toàn bảng.
 - [ ] **An toàn tự động hóa**: Mọi script VBA/Apps Script/Python đều chạy trên bản sao hoặc ghi sang sheet/file mới, không ghi đè dữ liệu thô ban đầu.
 - [ ] **Tham chiếu mẫu chuẩn**: Đã kiểm tra các công thức mẫu và ví dụ tại [references/templates.md](./references/templates.md).
