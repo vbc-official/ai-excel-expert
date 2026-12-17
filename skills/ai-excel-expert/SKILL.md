@@ -14,6 +14,8 @@ metadata:
 
 # AI Excel Expert
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng chuyên sâu về xử lý bảng tính (Microsoft Excel & Google Sheets), phân tích dữ liệu vận hành, thiết kế báo cáo KPI và tự động hóa quy trình lặp lại bằng công thức hiện đại, PivotTable, VBA, Google Apps Script hoặc Python (`openpyxl`/`pandas`).
 
 ## Khi nào kích hoạt (When to Use)
