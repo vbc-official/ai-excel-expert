@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-excel-expert",
   "homepage": "https://github.com/vbc-official",
-  "description": "Process spreadsheets, analyze data, and build reports. Xử lý bảng tính, phân tích dữ liệu và lập báo cáo. Target: Office Staff / Nhân viên văn phòng.",
+  "description": "Process spreadsheets, analyze data, and build reports | Xử lý bảng tính, phân tích dữ liệu và lập báo cáo",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Viết & tối ưu công thức: Tra cứu đa điều kiện (XLOOKUP, INDEX/MATCH), tổng hợp có điều kiện (SUMIFS, COUNTIFS), truy vấn mảng (QUERY, FILTER, UNIQUE) hoặc hàm tái sử dụng (LAMBDA, LET)",

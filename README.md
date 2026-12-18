@@ -57,6 +57,14 @@ Copy `skills/ai-excel-expert/` into `~/.gemini/config/skills/`, `~/.claude/skill
 - *"Làm sạch & chuẩn hóa dữ liệu: Xóa khoảng trắng thừa (TRIM), chuẩn hóa chữ hoa/thường (PROPER), tách chuỗi, chuyển đổi ngày tháng sai định dạng (Text-to-Date), loại bỏ dòng trùng lặp"*
 - *"Thiết kế PivotTable & KPI Dashboard: Gợi ý cấu trúc bảng dữ liệu nguồn (Tidy Data), chọn chỉ số KPI, thiết kế bố cục biểu đồ và bộ lọc (Slicer) trực quan"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Process spreadsheets, analyze data, and build reports
+- **Target Audience:** Office Staff
+- **Operating Manual:** See [skills/ai-excel-expert/SKILL.md](./skills/ai-excel-expert/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-excel-expert to process spreadsheets, analyze data, and build reports."*
+
 ---
 
 ## License / Giấy phép

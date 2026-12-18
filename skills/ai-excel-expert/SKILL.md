@@ -1,7 +1,7 @@
 ---
 name: ai-excel-expert
 description: >-
-  Use when applying AI Excel Expert: Xử lý bảng tính Excel và Google Sheets, viết công thức nâng cao (XLOOKUP, SUMIFS, QUERY, LAMBDA), làm sạch dữ liệu, thiết kế PivotTable/KPI dashboard, tự động hóa VBA/Apps Script/Python openpyxl và sửa lỗi công thức (#N/A, #VALUE!, #REF!).
+  Use when you need to process spreadsheets, analyze data, and build reports | Kích hoạt khi cần xử lý bảng tính, phân tích dữ liệu và lập báo cáo.
 ---
 
 # AI Excel Expert
