@@ -1,15 +1,7 @@
 ---
 name: ai-excel-expert
-description: Xử lý bảng tính Excel và Google Sheets, viết công thức nâng cao (XLOOKUP, SUMIFS, QUERY, LAMBDA), làm sạch dữ liệu, thiết kế PivotTable/KPI dashboard, tự động hóa VBA/Apps Script/Python openpyxl và sửa lỗi công thức (#N/A, #VALUE!, #REF!).
-metadata:
-  code: "AI-08"
-  title: "AI Excel Expert"
-  group: "Tiềm năng"
-  priority: 7
-  target_users: "Nhân viên văn phòng"
-  score: 5
-  menu_categories: ["Popular", "Data & Analytics", "Documents"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Excel Expert: Xử lý bảng tính Excel và Google Sheets, viết công thức nâng cao (XLOOKUP, SUMIFS, QUERY, LAMBDA), làm sạch dữ liệu, thiết kế PivotTable/KPI dashboard, tự động hóa VBA/Apps Script/Python openpyxl và sửa lỗi công thức (#N/A, #VALUE!, #REF!).
 ---
 
 # AI Excel Expert
